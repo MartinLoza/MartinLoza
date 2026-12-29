@@ -20,7 +20,7 @@ R, Python, machine learning and high-performance computing, mostly with Micro-C,
 
 **Find me**
 
-[ORCID](https://orcid.org/0000-0002-3342-2643)
+[LinkedIn](https://www.linkedin.com/in/martinloza/) · [researchmap](https://researchmap.jp/mloza) · [ORCID](https://orcid.org/0000-0002-3342-2643)
 
 <a href="https://github.com/stats-organization/github-stats-extended">
   <picture>
