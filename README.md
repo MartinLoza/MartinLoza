@@ -14,6 +14,11 @@ I am an Assistant Professor at the Human Genome Center, The Institute of Medical
 
 R, Python, machine learning and high-performance computing, mostly with Micro-C, Hi-C, ChIP-seq, ATAC-seq and RNA-seq data.
 
+**Recent work**
+
+- [Housekeeping core promoters](https://github.com/MartinLoza/Housekeeping-Core-Promoters): promoters that are active across human cell types, and why they matter in cancer ([paper](https://doi.org/10.1093/nar/gkad1164))
+- [lncRNA and transcription factor genes](https://github.com/MartinLoza/lncRNA_TF_pairs_analysis): which ones are close in the genome and expressed together ([paper](https://doi.org/10.1038/s41598-026-54819-z))
+
 **A tool I made**
 
 [Canek](https://github.com/MartinLoza/Canek): an R package to correct batch effects in single-cell RNA-seq data. It is on [CRAN](https://cran.r-project.org/package=Canek) and [Bioconda](https://anaconda.org/bioconda/r-canek).
