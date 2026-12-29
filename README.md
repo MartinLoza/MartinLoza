@@ -1,58 +1,30 @@
+### Hola!! I am Martin 👋
 
-<!-- README.md is generated from README.Rmd. Please edit that file -->
+I want to understand how DNA organization and other mechanisms regulate gene expression.
 
-# martinloza
+I am an Assistant Professor at the Human Genome Center, The Institute of Medical Science, The University of Tokyo 🇯🇵. I started in mechatronics and control engineering in Mexico 🇲🇽, and moved to computational biology during my PhD at Osaka University.
 
-<!-- badges: start -->
+**What I like**
 
-<!-- badges: end -->
+- 🧬 Chromatin organization, especially how regulatory elements contact each other within and across chromosomes
+- 🎛️ Gene regulation and epigenetics, especially housekeeping promoters
+- 🔬 Methods for single-cell and spatial transcriptomics
 
-### Hola\!\! I am Martin 👋
+**What I use**
 
-My goal is to improve everyone’s quality of life with science (nerdy 😄)
+R, Python, machine learning and high-performance computing, mostly with Micro-C, Hi-C, ChIP-seq, ATAC-seq and RNA-seq data.
 
-<!--
-**MartinLoza/MartinLoza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**A tool I made**
 
-Here are some ideas to get you started:
+[Canek](https://github.com/MartinLoza/Canek): an R package to correct batch effects in single-cell RNA-seq data. It is on [CRAN](https://cran.r-project.org/package=Canek) and [Bioconda](https://anaconda.org/bioconda/r-canek).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Find me**
 
-[![Anurag’s github
-stats](https://github-readme-stats.vercel.app/api?username=MartinLoza&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+[ORCID](https://orcid.org/0000-0002-3342-2643)
 
-<!--
-What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
-
-
-
-```r
-summary(cars)
-#>      speed           dist       
-#>  Min.   : 4.0   Min.   :  2.00  
-#>  1st Qu.:12.0   1st Qu.: 26.00  
-#>  Median :15.0   Median : 36.00  
-#>  Mean   :15.4   Mean   : 42.98  
-#>  3rd Qu.:19.0   3rd Qu.: 56.00  
-#>  Max.   :25.0   Max.   :120.00
-```
-
-You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this. You could also use GitHub Actions to re-render `README.Rmd` every time you push. An example workflow can be found here: <https://github.com/r-lib/actions/tree/master/examples>.
-
-You can also embed plots, for example:
-
-![](README_files/figure-gfm/pressure-1.png)<!-- -->
-
-<!--
-
-In that case, don't forget to commit and push the resulting figure files, so they display on GitHub.
-
--->
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=MartinLoza&show_icons=true&hide_rank=true&theme=dark_github" />
+    <img src="https://github-stats-extended.vercel.app/api?username=MartinLoza&show_icons=true&hide_rank=true&theme=light_github" alt="Martin's GitHub stats" />
+  </picture>
+</a>
