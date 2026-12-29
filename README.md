@@ -16,7 +16,7 @@ R, Python, machine learning and high-performance computing, mostly with Micro-C,
 
 **Recent work**
 
-- [lncRNA and transcription factor genes](https://github.com/MartinLoza/lncRNA_TF_pairs_analysis): which ones are close in the genome and expressed together (2026, [paper](https://doi.org/10.1038/s41598-026-54819-z))
+- [lncRNA and transcription factor genes](https://github.com/MartinLoza/lncRNA_TF_pairs_analysis): analysis of their proximity in the genome, coexpression and conservation across species (2026, [paper](https://doi.org/10.1038/s41598-026-54819-z))
 - [Housekeeping core promoters](https://github.com/MartinLoza/Housekeeping-Core-Promoters): promoters that are active across human cell types, and why they matter in cancer (2024, [paper](https://doi.org/10.1093/nar/gkad1164), [list of promoters](https://doi.org/10.6084/m9.figshare.24448615.v1))
 
 **A tool I made**
